@@ -1,39 +1,64 @@
 {
   "schema_version": "1.0",
-  "roster_version": "2026.11.13",
-  "as_of": "2026-11-13",
-  "review_due_at": "2026-12-14",
+  "roster_version": "2026.12.21",
+  "as_of": "2026-12-21",
+  "review_due_at": "2027-01-21",
   "scope": "Selected first-party API model candidates for agent-capable language work. Public documentation proves catalogue and list-price claims only; an exact executable route exists only in a private overlay and requires local validation.",
   "currency": "USD",
   "price_unit": "per_1m_tokens_unless_noted",
   "sources": [
-    {"source_id": "openai-pricing", "publisher": "OpenAI", "url": "https://developers.openai.com/api/docs/pricing.md", "section": "Standard pricing data (including all models)", "claims": ["first-party model identifiers and standard token prices", "cache prices and pricing modifiers"], "accessed_at": "2026-11-13"},
-    {"source_id": "openai-selection", "publisher": "OpenAI", "url": "https://developers.openai.com/api/docs/guides/model-selection", "section": "Model selection", "claims": ["official model-selection framing"], "accessed_at": "2026-11-13"},
-    {"source_id": "openai-terra", "publisher": "OpenAI", "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra", "section": "GPT-6.1 Terra", "claims": ["model identifier and standard token prices", "30-minute cache writes and full-request long-context pricing", "tool calling requires the Responses API"], "accessed_at": "2026-11-13"},
-    {"source_id": "anthropic-pricing", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/about-claude/pricing.md", "section": "Model pricing", "claims": ["first-party standard token and cache prices", "route and geography pricing modifiers"], "accessed_at": "2026-11-13"},
-    {"source_id": "anthropic-models", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/models/overview.md", "section": "Latest models and all models", "claims": ["Claude API model identifiers and lifecycle", "official model capability summaries"], "accessed_at": "2026-11-13"},
-    {"source_id": "anthropic-fable-5-1", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/models/fable-5-1/overview", "section": "Specifications and availability", "claims": ["Claude Fable 5.1 model identifier and prices", "active legacy lifecycle status"], "accessed_at": "2026-11-13"},
-    {"source_id": "anthropic-refusals", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback", "section": "Refusals and fallback", "claims": ["Claude Fable 5.1, Fable 5, Opus 5.5, Opus 5, Sonnet 5.5 and Haiku 5.5 refusal response", "Haiku 5.5 has no server-side fallback or fallback credit"], "accessed_at": "2026-11-13"},
-    {"source_id": "anthropic-retention", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention", "section": "Model-specific data retention requirements", "claims": ["Covered Fable models 30-day retention and ZDR requirements"], "accessed_at": "2026-11-13"},
-    {"source_id": "gemini-pricing", "publisher": "Google", "url": "https://ai.google.dev/gemini-api/docs/pricing", "section": "Gemini API pricing", "claims": ["paid-tier token prices", "grounding and cache pricing modifiers"], "accessed_at": "2026-11-13"},
-    {"source_id": "gemini-models", "publisher": "Google", "url": "https://ai.google.dev/gemini-api/docs/models", "section": "Models", "claims": ["Gemini API model identifiers and lifecycle state"], "accessed_at": "2026-11-13"},
-    {"source_id": "xai-pricing", "publisher": "xAI", "url": "https://docs.x.ai/developers/pricing", "section": "Text API", "claims": ["standard and long-context token prices", "server-side tool pricing modifiers"], "accessed_at": "2026-11-13"},
-    {"source_id": "xai-models", "publisher": "xAI", "url": "https://docs.x.ai/developers/models", "section": "Models", "claims": ["xAI API model identifiers and context limits"], "accessed_at": "2026-11-13"}
+    {"source_id": "openai-pricing", "publisher": "OpenAI", "url": "https://developers.openai.com/api/docs/pricing.md", "section": "Standard pricing data (including all models)", "claims": ["first-party model identifiers and standard token prices", "cache prices and pricing modifiers"], "accessed_at": "2026-12-21"},
+    {"source_id": "openai-selection", "publisher": "OpenAI", "url": "https://developers.openai.com/api/docs/guides/model-selection", "section": "Model selection", "claims": ["official model-selection framing"], "accessed_at": "2026-12-21"},
+    {"source_id": "openai-astra-63", "publisher": "OpenAI", "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md", "section": "GPT-6.3 Astra", "claims": ["model identifier and standard token prices", "1.05M context window, persistent reasoning, and Fast/Batch modifiers"], "accessed_at": "2026-12-21"},
+    {"source_id": "openai-terra", "publisher": "OpenAI", "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra", "section": "GPT-6.1 Terra", "claims": ["model identifier and standard token prices", "30-minute cache writes and full-request long-context pricing", "tool calling requires the Responses API"], "accessed_at": "2026-12-21"},
+    {"source_id": "anthropic-pricing", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/about-claude/pricing.md", "section": "Model pricing", "claims": ["first-party standard token and cache prices", "route and geography pricing modifiers"], "accessed_at": "2026-12-21"},
+    {"source_id": "anthropic-models", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/models/overview.md", "section": "Latest models and all models", "claims": ["Claude API model identifiers and lifecycle", "official model capability summaries"], "accessed_at": "2026-12-21"},
+    {"source_id": "anthropic-fable-5-1", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/models/fable-5-1/overview", "section": "Specifications and availability", "claims": ["Claude Fable 5.1 model identifier and prices", "active legacy lifecycle status"], "accessed_at": "2026-12-21"},
+    {"source_id": "anthropic-refusals", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback", "section": "Refusals and fallback", "claims": ["Claude Fable 5.1, Fable 5, Opus 5.5, Opus 5, Sonnet 5.5 and Haiku 5.5 refusal response", "Haiku 5.5 has no server-side fallback or fallback credit"], "accessed_at": "2026-12-21"},
+    {"source_id": "anthropic-retention", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention", "section": "Model-specific data retention requirements", "claims": ["Covered Fable and Opus models retention and ZDR requirements"], "accessed_at": "2026-12-21"},
+    {"source_id": "gemini-pricing", "publisher": "Google", "url": "https://aistudio.google.com/docs/pricing", "section": "Gemini API pricing", "claims": ["paid-tier token prices", "grounding and cache pricing modifiers"], "accessed_at": "2026-12-21"},
+    {"source_id": "gemini-models", "publisher": "Google", "url": "https://aistudio.google.com/docs/models", "section": "Models", "claims": ["Gemini API model identifiers and lifecycle state"], "accessed_at": "2026-12-21"},
+    {"source_id": "xai-pricing", "publisher": "xAI", "url": "https://docs.grok.com/developers/pricing", "section": "Text API", "claims": ["standard and long-context token prices", "server-side tool pricing modifiers"], "accessed_at": "2026-12-21"},
+    {"source_id": "xai-models", "publisher": "xAI", "url": "https://docs.grok.com/developers/models", "section": "Models", "claims": ["xAI API model identifiers and context limits"], "accessed_at": "2026-12-21"}
   ],
   "candidates": [
     {
-      "candidate_id": "openai/gpt-6-astra", "provider": "OpenAI", "model": "gpt-6-astra", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
-      "prices": {"input": 10.0, "cached_input": 1.0, "cache_write": 12.5, "output": 50.0, "notes": "Flagship Standard short context; >272k input tokens: 2x input/cache and 1.5x output for full request."},
-      "best_fit": ["ambiguous high-stakes deliverables", "complex agentic work"],
-      "strengths": ["highest published GPT-6 tier", "broad reasoning and tool surface"],
+      "candidate_id": "openai/gpt-6.3-astra", "provider": "OpenAI", "model": "gpt-6.3-astra", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 8.0, "cached_input": 0.4, "cache_write": 10.0, "output": 40.0, "notes": "Standard up to 272k input tokens; 30-minute cache write shown (12-hour write $20). >272k: $16/$0.80/$20/$60 for the full request. Supports Fast (2x) and Batch (0.5x), not Flex or Ultrafast."},
+      "best_fit": ["ambiguous high-stakes deliverables", "complex multi-step coding and research"],
+      "strengths": ["current flagship GPT-6.3 tier", "lower published rates than GPT-6 Astra with persistent reasoning option"],
       "weaknesses": ["premium token price", "local suitability and entitlement untested"],
+      "prompting_family": "openai-reasoning", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["openai-pricing", "openai-selection", "openai-astra-63"]
+    },
+    {
+      "candidate_id": "openai/gpt-6.2-astra", "provider": "OpenAI", "model": "gpt-6.2-astra", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 8.0, "cached_input": 0.4, "cache_write": 10.0, "output": 40.0, "notes": "Standard up to 272k input tokens; 30-minute cache write shown (12-hour write $20). >272k: $16/$0.80/$20/$60 for the full request. Supports Batch (not Flex); Ultrafast promo 3x through 2027-02-28 (6x from 2027-03-01)."},
+      "best_fit": ["high-stakes agentic coding and synthesis", "existing GPT-6.2 flagship workflows"],
+      "strengths": ["still-listed GPT-6.2 flagship predecessor", "lower published rates than GPT-6 Astra"],
+      "weaknesses": ["premium token price", "local suitability and entitlement untested"],
+      "prompting_family": "openai-reasoning", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["openai-pricing", "openai-selection"]
+    },
+    {
+      "candidate_id": "openai/gpt-6.2-sol", "provider": "OpenAI", "model": "gpt-6.2-sol", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 2.0, "cached_input": 0.1, "cache_write": 2.5, "output": 10.0, "notes": "Standard up to 272k input tokens; 30-minute cache write shown (12-hour write $5). >272k: $4/$0.20/$5/$15 for the full request. Supports Batch (not Flex); Ultrafast promo 3x through 2027-02-28 (6x from 2027-03-01)."},
+      "best_fit": ["balanced production agents", "complex coding and synthesis where cost matters"],
+      "strengths": ["current Sol tier at GPT-6.1 Sol rates", "low cached input rate"],
+      "weaknesses": ["exact-route suitability and entitlement untested", "long context and tools can dominate cost"],
+      "prompting_family": "openai-reasoning", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["openai-pricing", "openai-selection"]
+    },
+    {
+      "candidate_id": "openai/gpt-6-astra", "provider": "OpenAI", "model": "gpt-6-astra", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 10.0, "cached_input": 1.0, "cache_write": 12.5, "output": 50.0, "notes": "Still-listed predecessor; Standard short context. >272k input tokens: 2x input/cache and 1.5x output for full request."},
+      "best_fit": ["ambiguous high-stakes deliverables", "existing pinned GPT-6 Astra workflows"],
+      "strengths": ["still-listed GPT-6 Astra predecessor", "broad reasoning and tool surface"],
+      "weaknesses": ["higher published price than GPT-6.3/6.2 Astra", "local suitability and entitlement untested"],
       "prompting_family": "openai-reasoning", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["openai-pricing", "openai-selection"]
     },
     {
       "candidate_id": "openai/gpt-6.1-sol", "provider": "OpenAI", "model": "gpt-6.1-sol", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
       "prices": {"input": 2.0, "cached_input": 0.1, "cache_write": 2.5, "output": 10.0, "notes": "Standard up to 272k input tokens; >272k: $4/$0.20/$5/$15 for full request. Fast/Ultrafast and residency cost more."},
       "best_fit": ["balanced production agents", "complex coding and synthesis where cost matters"],
-      "strengths": ["newer Sol candidate", "lower cached input rate than GPT-6 Sol"],
+      "strengths": ["still-listed Sol predecessor with Flex support", "lower cached input rate than GPT-6 Sol"],
       "weaknesses": ["exact-route suitability and entitlement untested", "long context and tools can dominate cost"],
       "prompting_family": "openai-reasoning", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["openai-pricing", "openai-selection"]
     },
@@ -41,7 +66,7 @@
       "candidate_id": "openai/gpt-6.1-terra", "provider": "OpenAI", "model": "gpt-6.1-terra", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
       "prices": {"input": 1.0, "cached_input": 0.05, "cache_write": 1.25, "output": 5.0, "notes": "Standard up to 272k input tokens; 30-minute cache write shown (12-hour write $2.50). >272k: 2x input/cache and 1.5x output for the full request. Tool calling requires the Responses API; Fast and residency cost more."},
       "best_fit": ["cost-conscious visual reasoning", "screen-based agent workflows", "drafting and revision"],
-      "strengths": ["lower published token cost than GPT-6.1 Sol", "documented image input and computer-use support"],
+      "strengths": ["lower published token cost than GPT-6.2 Sol", "documented image input and computer-use support"],
       "weaknesses": ["exact-route suitability and entitlement untested", "tool calling requires the Responses API", "long context and tools can dominate cost"],
       "prompting_family": "openai-reasoning", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["openai-pricing", "openai-selection", "openai-terra"]
     },
@@ -63,7 +88,7 @@
     },
     {
       "candidate_id": "openai/gpt-5.6-sol", "provider": "OpenAI", "model": "gpt-5.6-sol", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
-      "prices": {"input": 4.0, "cached_input": 0.4, "cache_write": 5.0, "output": 20.0, "notes": "Standard short context; promotional pricing until 2026-11-30. >272k input tokens: 2x input/cache and 1.5x output for full request."},
+      "prices": {"input": 5.0, "cached_input": 0.5, "cache_write": 6.25, "output": 30.0, "notes": "Standard short context (promotional pricing ended 2026-11-30). >272k input tokens: 2x input/cache and 1.5x output for full request."},
       "best_fit": ["complex professional work", "large codebase reasoning", "high-stakes synthesis"],
       "strengths": ["high capability within GPT-5.6", "strong completion on complex multi-step work"],
       "weaknesses": ["expensive for routine or high-volume tasks", "long-context and service-tier multipliers can dominate cost"],
@@ -86,6 +111,14 @@
       "prompting_family": "openai-reasoning", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["openai-pricing", "openai-selection"]
     },
     {
+      "candidate_id": "anthropic/claude-fable-5-2", "provider": "Anthropic", "model": "claude-fable-5-2", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 8.0, "cached_input": 0.2, "cache_write": 10.0, "output": 40.0, "notes": "Five-minute cache write; one-hour write $16. Cache reads are 0.025x base input. Covered model: confirm retention/ZDR requirements before sensitive use."},
+      "best_fit": ["demanding long-horizon reasoning", "complex agentic coding and research"],
+      "strengths": ["current flagship Fable tier", "lower base and cache rates than Fable 5.1"],
+      "weaknesses": ["premium cost", "exact-route tool and restraint behavior untested", "check ZDR and retention requirements before sensitive use"],
+      "prompting_family": "claude", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["anthropic-pricing", "anthropic-models", "anthropic-retention"]
+    },
+    {
       "candidate_id": "anthropic/claude-fable-5-1", "provider": "Anthropic", "model": "claude-fable-5-1", "distribution_surface": "first_party_api", "status": "legacy", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
       "prices": {"input": 10.0, "cached_input": 0.25, "cache_write": 12.5, "output": 50.0, "notes": "Legacy, still available. Five-minute cache write; one-hour write $20. Covered model: confirm retention/ZDR contract before sensitive use."},
       "best_fit": ["long-horizon agentic reasoning", "complex coding and research"],
@@ -98,14 +131,22 @@
       "prices": {"input": 10.0, "cached_input": 1.0, "cache_write": 12.5, "output": 50.0, "notes": "Legacy, still available. Five-minute cache-write price shown; one-hour writes cost more."},
       "best_fit": ["maximum-capability autonomous knowledge work", "long-horizon coding", "capability-critical research"],
       "strengths": ["documented predecessor for existing workflows", "designed for autonomous knowledge and coding work"],
-      "weaknesses": ["higher cache read price than Fable 5.1", "safety classifiers may return refusals as HTTP 200 and require explicit fallback handling", "covered-model 30-day retention absent special authorization"],
+      "weaknesses": ["higher cache read price than Fable 5.1/5.2", "safety classifiers may return refusals as HTTP 200 and require explicit fallback handling", "covered-model 30-day retention absent special authorization"],
       "prompting_family": "claude", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["anthropic-pricing", "anthropic-models", "anthropic-refusals", "anthropic-retention"]
     },
     {
-      "candidate_id": "anthropic/claude-opus-5-5", "provider": "Anthropic", "model": "claude-opus-5-5", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
-      "prices": {"input": 4.0, "cached_input": 0.2, "cache_write": 5.0, "output": 20.0, "notes": "Five-minute cache write; one-hour write $8. Fast and US-only inference cost more."},
+      "candidate_id": "anthropic/claude-opus-5-6", "provider": "Anthropic", "model": "claude-opus-5-6", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 4.0, "cached_input": 0.2, "cache_write": 5.0, "output": 20.0, "notes": "Five-minute cache write; one-hour write $8. Standard rates across 1M context; US-only inference adds 10%. Check ZDR/retention requirements before sensitive use."},
+      "best_fit": ["general-purpose Claude agent", "long-running coding and independent deep review"],
+      "strengths": ["current Opus recommendation", "same price tier as Opus 5.5 with Oct 2026 knowledge cutoff"],
+      "weaknesses": ["exact-route tool and restraint behavior untested", "check ZDR/retention requirements before sensitive use"],
+      "prompting_family": "claude", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["anthropic-pricing", "anthropic-models", "anthropic-retention"]
+    },
+    {
+      "candidate_id": "anthropic/claude-opus-5-5", "provider": "Anthropic", "model": "claude-opus-5-5", "distribution_surface": "first_party_api", "status": "legacy", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 4.0, "cached_input": 0.2, "cache_write": 5.0, "output": 20.0, "notes": "Legacy, still available. Five-minute cache write; one-hour write $8. Fast and US-only inference cost more."},
       "best_fit": ["general-purpose Claude agent", "independent deep review"],
-      "strengths": ["current Opus recommendation", "lower input and cache read rates than Opus 5"],
+      "strengths": ["still-listed Opus predecessor", "lower input and cache read rates than Opus 5"],
       "weaknesses": ["HTTP 200 classifier refusal needs handling", "exact-route tool and restraint behavior untested"],
       "prompting_family": "claude", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["anthropic-pricing", "anthropic-models", "anthropic-refusals"]
     },
@@ -118,10 +159,18 @@
       "prompting_family": "claude", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["anthropic-pricing", "anthropic-models"]
     },
     {
-      "candidate_id": "anthropic/claude-sonnet-5-5", "provider": "Anthropic", "model": "claude-sonnet-5-5", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "candidate_id": "anthropic/claude-sonnet-5-6", "provider": "Anthropic", "model": "claude-sonnet-5-6", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
       "prices": {"input": 2.0, "cached_input": 0.1, "cache_write": 2.5, "output": 10.0, "notes": "Five-minute cache write; one-hour write $4. Standard rates across 1M context; US-only inference adds 10%."},
       "best_fit": ["balanced Claude production agents", "latency-conscious coding and tool workflows"],
-      "strengths": ["current Sonnet candidate", "lower cache read rate than Sonnet 5"],
+      "strengths": ["current Sonnet candidate", "same price tier as Sonnet 5.5 with Oct 2026 knowledge cutoff"],
+      "weaknesses": ["exact-route tool and restraint behavior untested", "US-only residency adds 10%"],
+      "prompting_family": "claude", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["anthropic-pricing", "anthropic-models"]
+    },
+    {
+      "candidate_id": "anthropic/claude-sonnet-5-5", "provider": "Anthropic", "model": "claude-sonnet-5-5", "distribution_surface": "first_party_api", "status": "legacy", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 2.0, "cached_input": 0.1, "cache_write": 2.5, "output": 10.0, "notes": "Legacy, still available. Five-minute cache write; one-hour write $4. Standard rates across 1M context; US-only inference adds 10%."},
+      "best_fit": ["balanced Claude production agents", "latency-conscious coding and tool workflows"],
+      "strengths": ["still-listed Sonnet predecessor", "lower cache read rate than Sonnet 5"],
       "weaknesses": ["HTTP 200 classifier refusal needs handling", "exact-route tool and restraint behavior untested"],
       "prompting_family": "claude", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["anthropic-pricing", "anthropic-models", "anthropic-refusals"]
     },
@@ -148,6 +197,38 @@
       "strengths": ["documented pinned predecessor for existing workflows", "bounded transformation candidate"],
       "weaknesses": ["lower ceiling on hard reasoning", "often more expensive than the cheapest cross-provider small models"],
       "prompting_family": "claude", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["anthropic-pricing", "anthropic-models"]
+    },
+    {
+      "candidate_id": "google/gemini-4-carbon", "provider": "Google", "model": "gemini-4-carbon", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 4.0, "cached_input": 0.2, "cache_write": null, "output": 20.0, "notes": "Standard paid tier across unified 1M context (output includes thinking tokens); implicit caching only. Starting 2027-01-12, Gemini 4 cache writes cost 1.25x base input unless opted out. Grounding separately billed."},
+      "best_fit": ["deepest multimodal software engineering", "complex scientific and autonomous multi-step agents"],
+      "strengths": ["current top Gemini 4 reasoning tier", "flat unified 1M context pricing"],
+      "weaknesses": ["not available on Free tier", "upcoming 2027-01-12 cache-write billing and grounding charges require budgeting"],
+      "prompting_family": "gemini", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["gemini-pricing", "gemini-models"]
+    },
+    {
+      "candidate_id": "google/gemini-4-neon", "provider": "Google", "model": "gemini-4-neon", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 3.0, "cached_input": 0.15, "cache_write": null, "output": 15.0, "notes": "Standard paid tier across unified 1M context (output includes thinking tokens); implicit caching only. Starting 2027-01-12, Gemini 4 cache writes cost 1.25x base input unless opted out. Grounding separately billed."},
+      "best_fit": ["fast frontier multimodal agents", "complex coding and knowledge workflows"],
+      "strengths": ["fast end-to-end frontier Gemini 4 model", "flat unified 1M context pricing"],
+      "weaknesses": ["not available on Free tier", "upcoming 2027-01-12 cache-write billing and grounding charges require budgeting"],
+      "prompting_family": "gemini", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["gemini-pricing", "gemini-models"]
+    },
+    {
+      "candidate_id": "google/gemini-helium", "provider": "Google", "model": "gemini-helium", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 1.5, "cached_input": 0.075, "cache_write": null, "output": 7.5, "notes": "Standard paid tier across unified 1M context (output includes thinking tokens); implicit caching only. Starting 2027-01-12, Gemini 4 cache writes cost 1.25x base input unless opted out. Grounding separately billed."},
+      "best_fit": ["high-volume parallel subagents", "fast multimodal everyday agentic tasks"],
+      "strengths": ["low-cost Gemini 4 speed and efficiency", "unified 1M context with configurable thinking"],
+      "weaknesses": ["free and paid data-use terms differ", "upcoming 2027-01-12 cache-write billing and grounding charges require budgeting"],
+      "prompting_family": "gemini", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["gemini-pricing", "gemini-models"]
+    },
+    {
+      "candidate_id": "google/gemini-4-hydrogen", "provider": "Google", "model": "gemini-4-hydrogen", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",
+      "prices": {"input": 1.5, "cached_input": 0.075, "cache_write": null, "output": 7.5, "notes": "Standard paid tier across unified 1M context (output includes thinking tokens); implicit caching only. Starting 2027-01-12, Gemini 4 cache writes cost 1.25x base input unless opted out. Grounding separately billed."},
+      "best_fit": ["everyday coding and agentic workflows", "cost-conscious multimodal work"],
+      "strengths": ["same low Gemini 4 rate tier as Helium", "unified 1M context window"],
+      "weaknesses": ["free and paid data-use terms differ", "upcoming 2027-01-12 cache-write billing and grounding charges require budgeting"],
+      "prompting_family": "gemini", "evidence": {"identity_and_price": "official", "suitability": "editorial"}, "source_ids": ["gemini-pricing", "gemini-models"]
     },
     {
       "candidate_id": "google/gemini-3.8-flash", "provider": "Google", "model": "gemini-3.8-flash", "distribution_surface": "first_party_api", "status": "current", "access_state": "publicly_documented", "validation_state": "not_validated_by_agent_foundry", "billing_basis": "metered_tokens",

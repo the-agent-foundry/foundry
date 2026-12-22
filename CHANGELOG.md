@@ -4,6 +4,16 @@ All notable public updates to The Agent Foundry are tracked here.
 
 This repo uses date-based release tags for public update batches: `YYYY.MM.DD`.
 
+## 2026.12.21
+
+### Updated
+- Rechecked the selected model-candidate roster against official OpenAI, Anthropic, Google, and xAI documentation. Snapshot: December 21, 2026. Next review due: January 21, 2027; the specialist appendix remains historical.
+- Added publicly documented, locally unvalidated candidates: OpenAI `gpt-6.3-astra`, `gpt-6.2-astra`, and `gpt-6.2-sol`; Anthropic `claude-fable-5-2`, `claude-opus-5-6`, and `claude-sonnet-5-6`; Google `gemini-4-carbon`, `gemini-4-neon`, `gemini-helium`, and `gemini-4-hydrogen`.
+- Updated `openai/gpt-5.6-sol` back to post-promotion Standard rates ($5 / $0.50 / $6.25 / $30) after the November 30, 2026 promotion ended; marked retained Claude Opus 5.5 and Sonnet 5.5 as active legacy; documented the scheduled January 12, 2027 Gemini 4 cache-write billing change and updated Google/xAI canonical documentation URLs.
+
+### Migration
+- No breaking changes or migration required. Predecessors and their own prices remain listed; suitability is editorial, not local entitlement, validation, or activation.
+
 ## 2026.11.13
 
 ### Updated
